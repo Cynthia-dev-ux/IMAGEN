@@ -1,0 +1,3 @@
+/home/cynthiauribemartinez/Graficacion/Imagen/build/CMakeFiles/tata.dir
+/home/cynthiauribemartinez/Graficacion/Imagen/build/CMakeFiles/edit_cache.dir
+/home/cynthiauribemartinez/Graficacion/Imagen/build/CMakeFiles/rebuild_cache.dir
